@@ -1,0 +1,23 @@
+{
+  "name": "@helena/capacitor-automation",
+  "version": "0.1.0",
+  "description": "Reusable Capacitor 8 Android plugin for local, permission-aware device operations.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist/", "android/src/main/", "android/build.gradle", "README.md", "CHANGELOG.md", "docs/"],
+  "capacitor": { "android": { "src": "android" } },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "clean": "node --input-type=module -e \"import { rmSync } from 'node:fs'; rmSync('dist', { recursive: true, force: true })\""
+  },
+  "keywords": ["capacitor", "capacitor-plugin", "android", "automation", "device"],
+  "publishConfig": { "access": "public" },
+  "peerDependencies": { "@capacitor/core": ">=8.0.0 <9" },
+  "devDependencies": { "@capacitor/core": "8.6.2", "typescript": "~6.0.0" },
+  "engines": { "node": ">=20" }
+}
