@@ -75,4 +75,8 @@ Visão atual e etapas pendentes: [docs/status.md](docs/status.md). A pasta `exam
 
 ## GitHub e distribuição
 
-Remote preparado para `https://github.com/wellington0dev/capacitor-helena-automation.git`. O repositório foi criado como **privado e vazio**; nenhum commit foi enviado. Para compartilhar o código, faça revisão e `git push -u origin main` com uma conta autorizada. Nenhuma publicação npm foi realizada.
+O código-fonte está em `https://github.com/wellington0dev/capacitor-helena-automation.git`.
+O repositório GitHub está atualmente **privado**; o pacote tem licença MIT e
+`publishConfig.access=public`, mas não foi publicado no npm. Antes de alterar
+a visibilidade, revise também os metadados de autoria do commit, que incluem
+um endereço de e-mail pessoal.
